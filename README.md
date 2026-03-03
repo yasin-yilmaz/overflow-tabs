@@ -1,75 +1,88 @@
-# React + TypeScript + Vite
+# Overflow Tabs
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A measurement-based React tabs component that automatically moves overflowing tabs into a dropdown.
 
-Currently, two official plugins are available:
+Designed for real-world layouts where tabs must not wrap and layout shifts must be controlled.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Pixel-accurate DOM measurement
+- Intelligent overflow handling
+- Optional swap behavior
+- Active tab visibility enforcement
+- Stable “More” button reservation
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## Installation
 
-## Expanding the ESLint configuration
+Clone the repository:
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+git clone https://github.com/yasin-yilmaz/overflow-tabs.git
+cd overflow-tabs
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Install dependencies:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
 ```
+
+---
+
+## Development
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+If Storybook is included:
+
+```bash
+npm run storybook
+```
+
+---
+
+## Build
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+Preview production build (if applicable):
+
+```bash
+npm run start
+```
+
+---
+
+## Usage
+
+```tsx
+<OverflowTabs tabs={tabs} activeKey={activeKey} onChange={setActiveKey} />
+```
+
+---
+
+## Tech Stack
+
+- React
+- TypeScript
+- TailwindCSS
+- shadcn/ui
+- Radix Dropdown
+
+---
+
+## Author
+
+Yasin Yılmaz
+📧 [yasin.yilmaz@sistematik.net.tr](mailto:yasin.yilmaz@sistematik.net.tr)
+🔗 [https://github.com/yasin-yilmaz](https://github.com/yasin-yilmaz)

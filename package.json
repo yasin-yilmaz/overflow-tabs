@@ -1,8 +1,13 @@
 {
   "name": "overflow-tabs",
-  "private": true,
+  "private": false,
   "version": "0.1.0",
   "type": "module",
+  "author": {
+    "name": "yasin yilmaz",
+    "email": "yasin.yilmaz@sistematik.net.tr",
+    "url": "https://github.com/yasin-yilmaz"
+  },
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
